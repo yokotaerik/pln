@@ -1,0 +1,8 @@
+nltk>=3.8
+spacy>=3.7
+requests>=2.31
+pandas>=2.0
+matplotlib>=3.7
+# Modelos spaCy (instalar via):
+# python -m spacy download pt_core_news_sm
+# python -m spacy download pt_core_news_md
